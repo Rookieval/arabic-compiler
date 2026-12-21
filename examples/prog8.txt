@@ -1,0 +1,8 @@
+# حساب باقي القسمة: Remainder = Dividend - (Divisor * Quotient)
+عرف س
+س = 17
+عرف ص
+ص = 5
+باقي س ص
+اطبع س
+انتهى
